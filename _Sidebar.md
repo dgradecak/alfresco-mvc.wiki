@@ -1,4 +1,4 @@
 # Alfresco @MVC
-* [REST][REST]
+* [REST](REST)
 * [AOP][AOP]
 * [QueryTemplate][QueryTemplate]
