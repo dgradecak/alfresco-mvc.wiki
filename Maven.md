@@ -25,7 +25,7 @@ Latest release version:
 ```
 <dependency>
   <groupId>com.gradecak.alfresco</groupId>
-  <artifactId>alfresco-mvc</artifactId>
+  <artifactId>alfresco-mvc-XXX</artifactId>
   <version>6.0.0-RELEASE</version>
 </dependency>
 ```
