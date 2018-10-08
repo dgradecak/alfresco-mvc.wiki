@@ -1,6 +1,11 @@
+Personally I do not like webscripts because of the boilerplate code that comes with them (XML, FTL, Java/Javascript). Also I am not a big fan of javascript on the server side esither, as in a medium sized application this becomes unmaintainable. That is why I wrote Alfresco @MVC.
+
+Alfresco @MVC consist of several libraries for REST, AOP and QueryTemplate.
+
 since Alfresco MVC 6.0.0
 ---
 - Alfresco 6 is supported alongside with Spring 5.x MVC features
+- Spring Data dependencies for pagination are removed in favor of Alfresco Params pagination
 - New annotation @Enabled configuration for Alfresco @MVC Rest
 - QueryTemplate was droped in order to reuse the new public apis and their services
 - Alfresco @MVC dist (amp distribution) is dropped, since we only provide libraries instead of concrete Alfresco modules. However our samples could still be provided as AMPs too.
