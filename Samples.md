@@ -5,6 +5,6 @@ Alfresco @MVC comes with a couple of sample applications that are located [here]
 - alfresco-mvc-rest-sample 			=> http://localhost:8080/alfresco/service/mvc/rest/sample
 - alfresco-mvc-aop-sample 			=> http://localhost:8080/alfresco/service/mvc/aop/sample
 - alfresco-mvc-querytemplate-sample => http://localhost:8080/alfresco/service/mvc/querytemplate/sample 
-                                       http://localhost:8080/alfresco/service/mvc/querytemplate/search (search engine has to be enabled)
+                                       http://localhost:8080/alfresco/service/mvc/querytemplate/search (search engine has to be enabled) as of v7 this has been @deprecated
                                        
 alfresco-mvc-querytemplate-sample is the most complete sample that reassemble all the features of Alfresco @MVC
