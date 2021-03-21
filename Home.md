@@ -10,9 +10,18 @@ Alfresco @MVC consists of several libraries for [REST](REST), [AOP](AOP) and [Qu
 <dependency>
   <groupId>com.gradecak.alfresco</groupId>
   <artifactId>alfresco-mvc-XXX</artifactId>
-  <version>7.5.0-RELEASE</version>
+  <version>7.5.1-RELEASE</version>
 </dependency>
 ```
+
+Supported Alfresco versions
+----
+v7.5.1-RELEASE
+-
+- Possibility to disable parent context servlet behavior @AlfrescoDispatcherWebscript(... servletConfigOptions = {ServletConfigOptions.DISABLED_PARENT_HANDLER_MAPPINGS, ...})
+- DispatcherWebscript servlet context can inherit all parent context properties (alfresco global included), or by annotation @AlfrescoDispatcherWebscript(inheritGlobalProperties = true, ...)  
+- Tested on Alfresco Community 6.2.0-GA, 7.0.0
+- Tested on Alfresco Enterprise  6.2
 
 since Alfresco MVC 7.5.0
 ---
