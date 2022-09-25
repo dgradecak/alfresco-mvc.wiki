@@ -10,12 +10,21 @@ Alfresco @MVC consists of several libraries for [REST](REST), [AOP](AOP) and [Qu
 <dependency>
   <groupId>com.gradecak.alfresco</groupId>
   <artifactId>alfresco-mvc-XXX</artifactId>
-  <version>7.5.1-RELEASE</version>
+  <version>8.0.0</version>
 </dependency>
 ```
 
 Supported Alfresco versions
 ----
+v8.0.0
+-
+- Default Servlet context updated to support updated to Jackson2
+- removing ResponseMapBuilder.class
+- Removing querytemplate
+- tests improved
+- Tested on Alfresco Community 7.1.x, 7.2.x
+- Tested on Alfresco Enterprise  7.1.x, 7.2.x
+
 v7.5.1-RELEASE
 -
 - Possibility to disable parent context servlet behavior @AlfrescoDispatcherWebscript(... servletConfigOptions = {ServletConfigOptions.DISABLED_PARENT_HANDLER_MAPPINGS, ...})
