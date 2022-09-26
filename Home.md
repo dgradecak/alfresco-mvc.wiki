@@ -20,7 +20,7 @@ v8.0.0
 -
 - dispatcherServlet bean added in the ServletContext (allows easier usage of other integrations like Spring Boot, OpenAPI,...)
 - Default Servlet context updated to support updated to Jackson2
-- removing ResponseMapBuilder.class
+- removing ResponseMapBuilder class
 - Removing querytemplate
 - tests improved
 - Tested on Alfresco Community 7.1.x, 7.2.x
