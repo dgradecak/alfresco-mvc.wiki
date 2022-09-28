@@ -3,7 +3,7 @@ The missing glue between Alfresco and Spring MVC
 
 Personally I do not like webscripts because of the boilerplate code that comes with them (XML, FTL, Java/Javascript). Also I am not a big fan of javascript on the server side esither, as in a medium sized application this becomes unmaintainable. That is why I wrote Alfresco @MVC.
 
-Alfresco @MVC consists of several libraries for [REST](REST), [AOP](AOP) and [QueryTemplate](QueryTemplate). 
+Alfresco @MVC consists of two libraries: [REST](REST) and [AOP](AOP). 
 
 [Distributed on Maven Central](https://search.maven.org/search?q=alfresco-mvc)
 ```
