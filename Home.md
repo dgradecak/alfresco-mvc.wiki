@@ -21,7 +21,7 @@ v8.0.0
 - dispatcherServlet bean added in the ServletContext (allows easier usage of other integrations like Spring Boot, OpenAPI,...)
 - Default Servlet context updated to support updated to Jackson2
 - removing ResponseMapBuilder class, use a Map builder instead
-- Removing EnableAlfrescoMvcDispatcherServlet, use @EnableWebMvc or @EnableWebAlfrescoMvc and if you are using 
+- Removing @EnableAlfrescoMvcDispatcherServlet and @EnableWebAlfrescoMvc , use @EnableWebMvc and if you are using 
 @AlfrescoDispatcherWebscript(servletContext = CustomServletContext.class) check if you want to  @Import(DefaultAlfrescoMvcServletContextConfiguration.class) or provide your own servlet context full configuration
 - Removing querytemplate
 - tests improved
