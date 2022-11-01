@@ -24,6 +24,7 @@ v8.0.0
 - Removing @EnableAlfrescoMvcDispatcherServlet and @EnableWebAlfrescoMvc , use @EnableWebMvc and if you are using 
 @AlfrescoDispatcherWebscript(servletContext = CustomServletContext.class) check if you want to  @Import(DefaultAlfrescoMvcServletContextConfiguration.class) or provide your own servlet context full configuration
 - Removing querytemplate
+- alfresco-mvc-bom is renamed to alfresco-mvc-dependencies
 - tests improved
 - droping -RELEASE in the release version name
 - Tested on Alfresco Community 7.1.x, 7.2.x
