@@ -26,6 +26,7 @@ v8.0.0
 - Removing querytemplate
 - alfresco-mvc-bom is renamed to alfresco-mvc-dependencies
 - tests improved
+- maven wrapper added
 - droping -RELEASE in the release version name
 - Tested on Alfresco Community 7.1.x, 7.2.x
 - Tested on Alfresco Enterprise  7.1.x, 7.2.x
