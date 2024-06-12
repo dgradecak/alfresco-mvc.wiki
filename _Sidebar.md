@@ -4,4 +4,3 @@
 * [Samples](Samples)
 * [REST](REST)
 * [AOP](AOP)
-* [QueryTemplate](QueryTemplate) Removed
