@@ -19,7 +19,7 @@ Supported Alfresco versions
 v9.0.0
 - support for jakarta servlet
 - older ACS versions (prior to 23.x) are not compatible
-- Tested on Alfresco Community 23.1.0
+- Tested on Alfresco Community 23.1.0, 23.2.1
 
 v8.0.0
 -
