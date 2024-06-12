@@ -17,6 +17,7 @@ Alfresco @MVC consists of two libraries: [REST](REST) and [AOP](AOP).
 Supported Alfresco versions
 ----
 v9.0.0
+-
 - support for jakarta servlet
 - older ACS versions (prior to 23.x) are not compatible
 - Tested on Alfresco Community 23.1.0, 23.2.1
