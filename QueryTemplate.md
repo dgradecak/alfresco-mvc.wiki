@@ -1,4 +1,4 @@
-Removed as of version 9.0.0
+Removed as of version 8.0.0
 
 A staticly typed query builder for Alfresco search services.
 
