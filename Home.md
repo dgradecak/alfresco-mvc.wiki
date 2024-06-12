@@ -10,12 +10,17 @@ Alfresco @MVC consists of two libraries: [REST](REST) and [AOP](AOP).
 <dependency>
   <groupId>com.gradecak.alfresco</groupId>
   <artifactId>alfresco-mvc-XXX</artifactId>
-  <version>8.0.0</version>
+  <version>9.0.0</version>
 </dependency>
 ```
 
 Supported Alfresco versions
 ----
+v9.0.0
+- support for jakarta servlet
+- older ACS versions (prior to 23.x) are not compatible
+- Tested on Alfresco Community 23.1.0
+
 v8.0.0
 -
 - dispatcherServlet bean added in the ServletContext (allows easier usage of other integrations like Spring Boot, OpenAPI,...)
