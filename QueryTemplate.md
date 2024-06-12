@@ -1,3 +1,5 @@
+Removed as of version 9.0.0
+
 A staticly typed query builder for Alfresco search services.
 
 As of v7 QueryTemplate and mappers are being @deprecated in favor of the new Alfresco REST API services on the repository side.
