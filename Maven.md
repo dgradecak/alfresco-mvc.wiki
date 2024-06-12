@@ -13,12 +13,6 @@ Alfresco @MVC is distribute on [maven central](https://search.maven.org/search?q
   	<artifactId>alfresco-mvc-aop</artifactId>
   	<scope>compile</scope>
   </dependency>
-  
-  <dependency>
-  	<groupId>com.gradecak.alfresco-mvc</groupId>
-  	<artifactId>alfresco-mvc-querytemplate</artifactId>
-  	<scope>compile</scope>
-  </dependency>
 ```
 
 Latest release version:
@@ -26,7 +20,7 @@ Latest release version:
 <dependency>
   <groupId>com.gradecak.alfresco</groupId>
   <artifactId>alfresco-mvc-XXX</artifactId>
-  <version>6.0.0-RELEASE</version>
+  <version>9.0.0</version>
 </dependency>
 ```
 
