@@ -75,3 +75,28 @@ since Alfresco MVC 5.0.0
 - include a deployable alfresco project (alfresco-mvc-samples-bom/alfresco-5.2.e). You need to configure the database and alf_data
 - an AMP artifact can be build from the source code (mvn clean package). You will find it under alfresco-mvc-dist/target. However, it is better to include the dependencies in your build
 
+Warning
+----
+In the latest tomcat releases multipart servlet configuration has been disabled by default. This means that if you are uploading files using this library features over webscripts that you might encounter a problem. Therfore I would suggest to create a new servlet mapping for your extension.
+- using web fragments
+
+create web-fragment.xml in a META-INF folder on the classpath (usually in resources or config)
+
+```
+<web-fragment>
+   <servlet>
+      <servlet-name>myAppServlet</servlet-name>
+      <servlet-class>org.alfresco.repo.web.scripts.AlfrescoWebScriptServlet</servlet-class>
+	  <multipart-config />
+      <init-param>
+         <param-name>authenticator</param-name>
+         <param-value>webscripts.authenticator.remoteuser</param-value>
+      </init-param>
+   </servlet>
+	
+	<servlet-mapping>
+		<servlet-name>myAppServlet</servlet-name>
+		<url-pattern>/myapp/*</url-pattern>
+	</servlet-mapping>
+</web-fragment>
+```
